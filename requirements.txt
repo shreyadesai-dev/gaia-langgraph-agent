@@ -1,0 +1,16 @@
+# Python packages used by the Colab project.
+# Versions are intentionally unpinned; exact environment versions were not recorded here.
+smolagents[openai]
+langgraph
+langchain-core
+langchain-openai
+langchain-google-genai
+tavily-python
+ddgs
+beautifulsoup4
+requests
+pandas
+openpyxl
+huggingface_hub
+openai-whisper
+torch
