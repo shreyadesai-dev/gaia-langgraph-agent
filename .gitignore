@@ -221,3 +221,33 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# GAIA attachments and evaluation artifacts
+attachments/
+datasets/
+data/
+transcript_cache/
+results/
+????????-????-????-????-????????????.*
+*.csv
+*.mp3
+*.wav
+*.xlsx
+*.zip
+
+# Credentials
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.json
+credentials.json
+
+# Model weights
+*.pt
+*.pth
+*.safetensors
+
+# macOS
+.DS_Store
